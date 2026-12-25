@@ -33,19 +33,7 @@
 <a id="player"></a>
 ## `> whoami`
 
-```ts
-const vicky = {
-  name: "Vigneshwaran S G",
-  handle: "Vicky-45-11",
-  focus: ["AI / ML", "Full-Stack", "Creative WebGL"],
-  currentlyBuilding: "AI/ML and full-stack projects",
-  currentlyLearning: ["PyTorch", "LSTM", "CNN", "Generative AI", "Scalable AI systems"],
-  lookingToCollaborateOn: ["AI", "Machine Learning", "Innovative software projects"],
-  lookingForHelpWith: ["Advanced Deep Learning", "Real-world AI applications"],
-  askMeAbout: ["Python", "Java", "C++", "DSA", "SQL", "AI/ML", "React", "Node.js", "Git"],
-  funFact: "The best way to learn technology is by building projects with it.",
-} as const;
-```
+<p align="center"><img src="assets/card-whoami.svg" width="100%" alt="Vigneshwaran S G: AI/ML, full-stack and creative WebGL. Learning PyTorch, LSTM, CNN, Generative AI"></p>
 
 ### 🎮 Player card
 
@@ -145,71 +133,7 @@ Advanced deep learning and real-world AI applications.
 <a id="inventory"></a>
 ## 🧰 Inventory (tech arsenal)
 
-<details open>
-<summary><b>🎒 Open / close the backpack</b></summary>
-<br/>
-
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,html,css,powershell&theme=dark" alt="Languages" />
-
-**Frontend & 3D**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,solidjs,threejs,vite,tailwind&theme=dark" alt="Frontend and 3D" />
-
-**Backend & APIs**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,deno,prisma,nginx&theme=dark" alt="Backend" />
-
-**AI / ML**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,anaconda&theme=dark" alt="AI and ML" /><br/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-
-**Cloud, DevOps & Monitoring**<br/>
-<img src="https://skillicons.dev/icons?i=aws,azure,vercel,git,github,grafana&theme=dark" alt="Cloud and DevOps" />
-
-**Data**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&theme=dark" alt="Data" /><br/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-
-**Design, 3D & Motion**<br/>
-<img src="https://skillicons.dev/icons?i=figma,blender,ae,unity,unreal&theme=dark" alt="Design" />
-
-**Hardware & Systems**<br/>
-<img src="https://skillicons.dev/icons?i=arduino,windows&theme=dark" alt="Hardware and systems" />
-
-</div>
-
-</details>
-
-<details>
-<summary><b>More tools I've worked with</b> (click to expand)</summary>
-<br/>
-
-![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=flat-square&logo=datadog&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=flat-square&logo=render&logoColor=white)
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=flat-square&logo=chart.js&logoColor=white)
-![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white)
-![Jinja](https://img.shields.io/badge/jinja-white.svg?style=flat-square&logo=jinja&logoColor=black)
-![Meteor](https://img.shields.io/badge/meteorjs-%23d74c4c.svg?style=flat-square&logo=meteor&logoColor=white)
-![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat-square&logo=web3.js&logoColor=white)
-![Stylus](https://img.shields.io/badge/stylus-%23ff6347.svg?style=flat-square&logo=stylus&logoColor=white)
-![Buefy](https://img.shields.io/badge/Buefy-7957D5?style=flat-square&logo=buefy&logoColor=white)
-![Realm](https://img.shields.io/badge/Realm-39477F?style=flat-square&logo=realm&logoColor=white)
-![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=flat-square&logo=CrateDB&logoColor=white)
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white)
-![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=flat-square&logo=proto.io&logoColor=00e5ff)
-![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=flat-square&logo=sketch&logoColor=black)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white)
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=flat-square&logo=cisco&logoColor=black)
-![Zigbee](https://img.shields.io/badge/zigbee-%23EB0443.svg?style=flat-square&logo=zigbee&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat-square&logo=windows-terminal&logoColor=white)
-![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=flat-square&logo=Meta&logoColor=white)
-![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=flat-square&logo=amd&logoColor=white)
-![NVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=flat-square&logo=nVIDIA&logoColor=white)
-
-</details>
+<p align="center"><img src="assets/card-inventory.svg" width="100%" alt="Tech inventory: languages, frontend, backend, AI/ML, cloud, data, design and hardware tools"></p>
 
 <p align="right"><a href="#top">⬆ back to top</a></p>
 
@@ -217,46 +141,11 @@ Advanced deep learning and real-world AI applications.
 
 ## 🧬 Skill map
 
-```mermaid
-mindmap
-  root((Vicky))
-    AI / ML
-      PyTorch
-      CNN
-      LSTM
-      Generative AI
-    Full-Stack
-      React
-      Node.js
-      FastAPI
-      SQL
-    Creative WebGL
-      Three.js
-      GLSL
-      R3F
-    Core
-      Python
-      Java
-      C++
-      DSA
-```
+<p align="center"><img src="assets/card-skills.svg" width="100%" alt="Skill map: AI/ML, full-stack, creative WebGL and core skills"></p>
 
 ## 🗺️ Learning roadmap
 
-```mermaid
-flowchart LR
-  A[Python · DSA · SQL] --> B[ML basics<br/>scikit-learn · pandas · NumPy]
-  B --> C[Deep learning<br/>PyTorch · CNN · LSTM]
-  C --> D[Generative AI]
-  D --> E[Scalable AI systems<br/>APIs · cloud · monitoring]
-  A --> F[Full-stack<br/>React · Node.js · FastAPI]
-  F --> E
-  F --> G[Creative WebGL<br/>Three.js · GLSL]
-  G --> E
-  style C fill:#a978ff,stroke:#fff,color:#fff
-  style D fill:#a978ff,stroke:#fff,color:#fff
-  style E fill:#ffb14f,stroke:#fff,color:#000
-```
+<p align="center"><img src="assets/card-roadmap.svg" width="100%" alt="Roadmap: Python, DSA, SQL to ML, deep learning, generative AI and scalable AI systems, with full-stack and WebGL branches"></p>
 
 > The highlighted nodes are what I'm learning right now.
 
