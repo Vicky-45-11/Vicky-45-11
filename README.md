@@ -49,21 +49,7 @@ const vicky = {
 
 ### 🎮 Player card
 
-```text
-╔══════════════════════════════════════════════╗
-║  PLAYER   : Vicky-45-11                      ║
-║  CLASS    : AI Engineer / WebGL Wizard       ║
-║  STATUS   : 🟢 online, building something    ║
-╠══════════════════════════════════════════════╣
-║  AI / ML      ████████████░░░░░░░░  LEARNING ║
-║  FULL-STACK   ██████████████░░░░░░  SOLID    ║
-║  WEBGL / 3D   ███████████████░░░░░  FAVOURITE║
-║  DSA          █████████████░░░░░░░  DAILY    ║
-╠══════════════════════════════════════════════╣
-║  QUEST    : PyTorch → LSTM → CNN → GenAI     ║
-║  LOOT     : projects shipped, bugs squashed  ║
-╚══════════════════════════════════════════════╝
-```
+<p align="center"><img src="assets/card-player.svg" width="100%" alt="Player card: Vicky-45-11, AI Engineer / WebGL Wizard. AI/ML learning, full-stack solid, WebGL favourite, DSA daily"></p>
 
 <table>
 <tr>
@@ -95,37 +81,9 @@ Advanced deep learning and real-world AI applications.
 <a id="classes"></a>
 ## 🧙 Pick a class
 
-> Click a class to expand it.
+<p align="center"><img src="assets/card-classes.svg" width="100%" alt="Three classes: AI/ML Engineer, Full-Stack Developer, Creative WebGL Wizard"></p>
 
-<details>
-<summary><b>🧠 AI / ML Engineer</b></summary>
-<br/>
-
-**Skills:** PyTorch · TensorFlow · Keras · scikit-learn · Pandas · NumPy
-**Currently levelling up:** LSTM, CNN, Generative AI
-**Proof of work:** [CivicLens AI](https://github.com/Vicky-45-11/civiclens-ai), a PyTorch image classifier with duplicate detection for civic issue reports.
-
-</details>
-
-<details>
-<summary><b>⚙️ Full-Stack Developer</b></summary>
-<br/>
-
-**Skills:** React · Next.js · Node.js · Express · FastAPI · PostgreSQL · Supabase
-**Currently levelling up:** scalable APIs, cloud deploys, monitoring
-**Proof of work:** [Murmur](https://github.com/Vicky-45-11/murmur-voice-site) and [SecondLife AI](https://github.com/Vicky-45-11/secondlife-ai).
-
-</details>
-
-<details>
-<summary><b>🌌 Creative WebGL Wizard</b></summary>
-<br/>
-
-**Skills:** Three.js · React Three Fiber · GLSL · GSAP · Framer Motion
-**Currently levelling up:** custom shaders and procedural geometry
-**Proof of work:** [GeoVerse](https://github.com/Vicky-45-11/geoverse) and [M340i Atelier](https://github.com/Vicky-45-11/m340i-atelier).
-
-</details>
+<p align="center"><b>Proof of work:</b> <a href="https://github.com/Vicky-45-11/civiclens-ai">CivicLens AI</a> · <a href="https://github.com/Vicky-45-11/murmur-voice-site">Murmur</a> · <a href="https://github.com/Vicky-45-11/secondlife-ai">SecondLife AI</a> · <a href="https://github.com/Vicky-45-11/geoverse">GeoVerse</a> · <a href="https://github.com/Vicky-45-11/m340i-atelier">M340i Atelier</a></p>
 
 <p align="right"><a href="#top">⬆ back to top</a></p>
 
