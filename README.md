@@ -4,27 +4,19 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=gradient&customColorList=12,20,24,30&text=VIGNESHWARAN%20S%20G&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=AI%20%2F%20ML%20%C2%B7%20Full-Stack%20%C2%B7%20Creative%20WebGL&descSize=20&descAlignY=64&animation=fadeIn" alt="Vigneshwaran S G, AI/ML, full-stack and creative WebGL" />
+<img src="assets/start-hero.svg" width="100%" alt="Vigneshwaran S G, AI Engineer / WebGL Wizard. AI/ML, full-stack and creative WebGL">
 
-<a href="https://github.com/Vicky-45-11">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A978FF&center=true&vCenter=true&width=720&lines=Building+AI%2FML+and+full-stack+projects;Learning+PyTorch%2C+LSTM%2C+CNN+%26+Generative+AI;Turning+ideas+into+3D+worlds+with+Three.js;The+best+way+to+learn+tech+is+to+build+with+it" alt="Typing animation" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Vicky-45-11&label=PROFILE+VIEWS&color=a978ff&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Vicky-45-11?label=FOLLOWERS&style=for-the-badge&color=4f9bff&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/github/stars/Vicky-45-11?label=STARS&style=for-the-badge&color=ffb14f&labelColor=0d1117&affiliations=OWNER" alt="Stars" />
-
-<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=Vicky-45-11&label=PROFILE+VIEWS&color=a371f7&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Vicky-45-11?label=FOLLOWERS&style=for-the-badge&color=58a6ff&labelColor=161b22" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Vicky-45-11?label=STARS&style=for-the-badge&color=ffa657&labelColor=161b22&affiliations=OWNER" alt="Stars" />
 
 <!-- quick-jump menu -->
-<a href="#player"><img src="https://img.shields.io/badge/PLAYER-CARD-a978ff?style=flat-square&labelColor=0d1117" alt="Player card" /></a>
-<a href="#classes"><img src="https://img.shields.io/badge/PICK-A_CLASS-4f9bff?style=flat-square&labelColor=0d1117" alt="Pick a class" /></a>
-<a href="#quests"><img src="https://img.shields.io/badge/QUEST-BOARD-ffb14f?style=flat-square&labelColor=0d1117" alt="Quest board" /></a>
-<a href="#inventory"><img src="https://img.shields.io/badge/INVENTORY-TECH-34d399?style=flat-square&labelColor=0d1117" alt="Inventory" /></a>
-<a href="#snake"><img src="https://img.shields.io/badge/FEED-THE_SNAKE-f43f5e?style=flat-square&labelColor=0d1117" alt="Snake" /></a>
-<a href="#connect"><img src="https://img.shields.io/badge/CONTACT-ME-e879f9?style=flat-square&labelColor=0d1117" alt="Contact" /></a>
+<a href="#player"><img src="assets/nav-player.svg" width="15.5%" alt="Player card"></a>
+<a href="#classes"><img src="assets/nav-classes.svg" width="15.5%" alt="Pick a class"></a>
+<a href="#quests"><img src="assets/nav-quests.svg" width="15.5%" alt="Quest board"></a>
+<a href="#inventory"><img src="assets/nav-inventory.svg" width="15.5%" alt="Inventory"></a>
+<a href="#snake"><img src="assets/nav-snake.svg" width="15.5%" alt="Snake"></a>
+<a href="#connect"><img src="assets/nav-connect.svg" width="15.5%" alt="Contact"></a>
 
 </div>
 
