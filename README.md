@@ -361,26 +361,12 @@ flowchart LR
 <a id="connect"></a>
 ## 🌐 Let's connect
 
+<p><img src="assets/connect-top.svg" width="100%" align="top" alt="Multiplayer lobby"><br><a href="mailto:sgvigneshwaran.coral@gmail.com"><img src="assets/connect-email.svg" width="25%" align="top" alt="email"></a><a href="https://www.linkedin.com/in/vigneshwaran-s-273a0a26b/"><img src="assets/connect-linkedin.svg" width="25%" align="top" alt="linkedin"></a><a href="https://vigneshwaran-portfolio-psi.vercel.app/"><img src="assets/connect-portfolio.svg" width="25%" align="top" alt="portfolio"></a><a href="https://www.instagram.com/_.vicky_45/"><img src="assets/connect-instagram.svg" width="25%" align="top" alt="instagram"></a><br><img src="assets/connect-bottom.svg" width="100%" align="top" alt="Ask me about Python, Java, C++, DSA, SQL, AI/ML, React, Node.js, Git"></p>
+
 <div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vs1130@srmist.edu.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-SLUG)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_.vicky_45)
-[![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white)](https://pinterest.com/VICKY)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefoxbrowser&logoColor=FF7139)](https://github.com/Vicky-45-11/vigneshwaran-portfolio)
-
-<br/>
 
 ### 😄 Dev joke (refresh the page for a new one)
 
-<img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Random dev joke" />
-
-<br/>
-
-💬 **Ask me about** Python · Java · C++ · DSA · SQL · AI/ML · React · Node.js · Git
-
-⚡ *"The best way to learn technology is by building projects with it."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=gradient&customColorList=12,20,24,30&section=footer" alt="" />
+<img src="https://readme-jokes.vercel.app/api?bgColor=%230d1117&borderColor=%233b2e5a&qColor=%23a371f7&aColor=%233fdc97&textColor=%23e6edf3" alt="Random dev joke">
 
 </div>
