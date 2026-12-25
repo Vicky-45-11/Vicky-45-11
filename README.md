@@ -319,14 +319,7 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vicky-45-11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vicky-45-11&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=Vicky-45-11&theme=tokyonight&hide_border=true" alt="Streak" />
-
-<br/>
-
-<img width="95%" src="https://ghchart.rshah.org/a978ff/Vicky-45-11" alt="Contribution chart" />
+<img width="100%" src="./assets/stats.svg" alt="Player stats" />
 
 <br/><br/>
 
