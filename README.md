@@ -138,34 +138,20 @@ Advanced deep learning and real-world AI applications.
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Vicky-45-11/geoverse"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vicky-45-11&repo=geoverse&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a978ff&border_radius=12&show_owner=false" alt="geoverse" /></a><br/>
-<img src="https://img.shields.io/badge/TRACK-Creative_WebGL-4f9bff?style=flat-square&labelColor=0d1117" alt="Creative WebGL" /> <img src="https://img.shields.io/badge/BUILD-3D_Globe-ffb14f?style=flat-square&labelColor=0d1117" alt="3D globe" />
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Vicky-45-11/m340i-atelier"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vicky-45-11&repo=m340i-atelier&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a978ff&border_radius=12&show_owner=false" alt="m340i-atelier" /></a><br/>
-<img src="https://img.shields.io/badge/TRACK-Creative_WebGL-4f9bff?style=flat-square&labelColor=0d1117" alt="Creative WebGL" /> <img src="https://img.shields.io/badge/BUILD-3D_Configurator-ffb14f?style=flat-square&labelColor=0d1117" alt="3D configurator" />
-</td>
+<td width="50%"><a href="https://github.com/Vicky-45-11/geoverse"><img width="100%" src="./assets/quest-geoverse.svg" alt="GeoVerse" /></a></td>
+<td width="50%"><a href="https://github.com/Vicky-45-11/civiclens-ai"><img width="100%" src="./assets/quest-civiclens-ai.svg" alt="CivicLens AI" /></a></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Vicky-45-11/civiclens-ai"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vicky-45-11&repo=civiclens-ai&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a978ff&border_radius=12&show_owner=false" alt="civiclens-ai" /></a><br/>
-<img src="https://img.shields.io/badge/TRACK-AI_/_ML-a978ff?style=flat-square&labelColor=0d1117" alt="AI / ML" /> <img src="https://img.shields.io/badge/BUILD-Civic_Tech-34d399?style=flat-square&labelColor=0d1117" alt="Civic tech" />
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Vicky-45-11/murmur-voice-site"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vicky-45-11&repo=murmur-voice-site&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a978ff&border_radius=12&show_owner=false" alt="murmur-voice-site" /></a><br/>
-<img src="https://img.shields.io/badge/TRACK-Full--Stack_+_AI-34d399?style=flat-square&labelColor=0d1117" alt="Full-stack and AI" /> <img src="https://img.shields.io/badge/BUILD-Voice_Dictation-ffb14f?style=flat-square&labelColor=0d1117" alt="Voice dictation" />
-</td>
+<td width="50%"><a href="https://github.com/Vicky-45-11/murmur-voice-site"><img width="100%" src="./assets/quest-murmur-voice-site.svg" alt="Murmur" /></a></td>
+<td width="50%"><a href="https://github.com/Vicky-45-11/secondlife-ai"><img width="100%" src="./assets/quest-secondlife-ai.svg" alt="SecondLife AI" /></a></td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Vicky-45-11/secondlife-ai"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vicky-45-11&repo=secondlife-ai&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a978ff&border_radius=12&show_owner=false" alt="secondlife-ai" /></a><br/>
-<img src="https://img.shields.io/badge/TRACK-Full--Stack_+_AI-34d399?style=flat-square&labelColor=0d1117" alt="Full-stack and AI" /> <img src="https://img.shields.io/badge/BUILD-Personal_Project-ffb14f?style=flat-square&labelColor=0d1117" alt="Personal project" />
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Vicky-45-11/vigneshwaran-portfolio"><img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vicky-45-11&repo=vigneshwaran-portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a978ff&border_radius=12&show_owner=false" alt="vigneshwaran-portfolio" /></a><br/>
-<img src="https://img.shields.io/badge/TRACK-Portfolio-e879f9?style=flat-square&labelColor=0d1117" alt="Portfolio" /> <img src="https://img.shields.io/badge/BUILD-Personal_Site-ffb14f?style=flat-square&labelColor=0d1117" alt="Personal site" />
-</td>
+<td width="50%"><a href="https://github.com/Vicky-45-11/vigneshwaran-portfolio"><img width="100%" src="./assets/quest-vigneshwaran-portfolio.svg" alt="Portfolio World" /></a></td>
+<td width="50%"><a href="https://github.com/Vicky-45-11/placement-portal"><img width="100%" src="./assets/quest-placement-portal.svg" alt="Placement Portal" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Vicky-45-11/EventManagement"><img width="100%" src="./assets/quest-eventmanagement.svg" alt="Event Management" /></a></td>
+<td width="50%"><img width="100%" src="./assets/quest-code-time-machine.svg" alt="Code Time Machine (private)" /></td>
 </tr>
 </table>
 
@@ -184,11 +170,13 @@ Advanced deep learning and real-world AI applications.
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
 | 🌍 [**GeoVerse**](https://github.com/Vicky-45-11/geoverse) | A real-time 3D Earth with a place explorer, three worlds and an Object Lab, driven by custom GLSL shaders | React · Three.js · R3F · TypeScript |
-| 🚗 [**M340i Atelier**](https://github.com/Vicky-45-11/m340i-atelier) | A cinematic 3D car showroom and configurator built from procedural geometry | React · Three.js · R3F · Zustand |
 | 🏙️ [**CivicLens AI**](https://github.com/Vicky-45-11/civiclens-ai) | Civic issue reporting: residents photograph and pin a problem, staff moderate, triage and resolve it with photo evidence, plus a PyTorch image classifier and duplicate detection | FastAPI · PostGIS · PyTorch · Next.js |
 | 🎙️ [**Murmur**](https://github.com/Vicky-45-11/murmur-voice-site) | A voice-dictation product site with a live demo and a typing speed test | React · Web Speech |
 | 🧠 [**SecondLife AI**](https://github.com/Vicky-45-11/secondlife-ai) | An e-waste awareness site that helps people give old devices a second life, with a labelled demo analysis flow | Next.js · React · Three.js · GSAP |
 | 💼 [**Portfolio**](https://github.com/Vicky-45-11/vigneshwaran-portfolio) | My portfolio as a block world you dig through: sky, caves, lava and a final dimension, with a hotbar, XP bar, weather and a project crafting table | React · TypeScript · Tailwind · Framer Motion |
+| 🎓 [**Placement Portal**](https://github.com/Vicky-45-11/placement-portal) | Campus placements: students apply to drives, recruiters shortlist, officers track offers | Java · Servlets · JSP · MySQL |
+| 🎉 [**Event Management**](https://github.com/Vicky-45-11/EventManagement) | College fest portal to browse, register for and manage events | JSP · Servlets · JavaScript · MySQL |
+| ⏳ **Code Time Machine** (private) | An animated 3D timeline of how a public GitHub repo grew | TypeScript · Vite |
 
 </details>
 
