@@ -63,7 +63,7 @@ Advanced deep learning and real-world AI applications.
 
 <p align="center"><img src="assets/card-classes.svg" width="100%" alt="Three classes: AI/ML Engineer, Full-Stack Developer, Creative WebGL Wizard"></p>
 
-<p align="center"><b>Proof of work:</b> <a href="https://github.com/Vicky-45-11/civiclens-ai">CivicLens AI</a> · <a href="https://github.com/Vicky-45-11/murmur-voice-site">Murmur</a> · <a href="https://github.com/Vicky-45-11/secondlife-ai">SecondLife AI</a> · <a href="https://github.com/Vicky-45-11/geoverse">GeoVerse</a> · <a href="https://github.com/Vicky-45-11/m340i-atelier">M340i Atelier</a></p>
+<p align="center"><b>Proof of work:</b> <a href="https://github.com/Vicky-45-11/AutoVision-AI">AutoVision AI</a> · <a href="https://github.com/Vicky-45-11/civiclens-ai">CivicLens AI</a> · <a href="https://github.com/Vicky-45-11/murmur-voice-site">Murmur</a> · <a href="https://github.com/Vicky-45-11/secondlife-ai">SecondLife AI</a> · <a href="https://github.com/Vicky-45-11/geoverse">GeoVerse</a> · <a href="https://github.com/Vicky-45-11/m340i-atelier">M340i Atelier</a></p>
 
 <p align="right"><a href="#top">⬆ back to top</a></p>
 
@@ -107,6 +107,7 @@ Advanced deep learning and real-world AI applications.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| 🚗 [**AutoVision AI**](https://github.com/Vicky-45-11/AutoVision-AI) | Identifies car parts in photos, flags uncertain predictions and uses Grad-CAM to highlight image regions that influenced the result | TensorFlow · Keras · FastAPI · Next.js |
 | 🌍 [**GeoVerse**](https://github.com/Vicky-45-11/geoverse) | A real-time 3D Earth with a place explorer, three worlds and an Object Lab, driven by custom GLSL shaders | React · Three.js · R3F · TypeScript |
 | 🏙️ [**CivicLens AI**](https://github.com/Vicky-45-11/civiclens-ai) | Civic issue reporting: residents photograph and pin a problem, staff moderate, triage and resolve it with photo evidence, plus a PyTorch image classifier and duplicate detection | FastAPI · PostGIS · PyTorch · Next.js |
 | 🎙️ [**Murmur**](https://github.com/Vicky-45-11/murmur-voice-site) | A voice-dictation product site with a live demo and a typing speed test | React · Web Speech |
